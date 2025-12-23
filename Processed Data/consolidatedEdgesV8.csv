@@ -1,0 +1,459 @@
+Source,Target,Type,Id,Label,Weight,travel_type
+Yio Chu Kang,NANYANG POLYTECHNIC,Directed,882,,1,Walk
+King Albert Park,NGEE ANN POLYTECHNIC,Directed,883,,1,Walk
+Woodlands North,REPUBLIC POLYTECHNIC,Directed,884,,1,Walk
+Dover,SINGAPORE POLYTECHNIC,Directed,885,,1,Walk
+Tampines West,TEMASEK POLYTECHNIC,Directed,886,,1,Walk
+Katong Park,DUNMAN HIGH SCHOOL,Directed,892,,1,Walk
+Kallang,DUNMAN HIGH SCHOOL,Directed,893,,1,Walk
+Mountbatten,DUNMAN HIGH SCHOOL,Directed,894,,1,Walk
+Botanic Gardens,NATIONAL JUNIOR COLLEGE,Directed,895,,1,Walk
+Tan Kah Kee,NATIONAL JUNIOR COLLEGE,Directed,896,,1,Walk
+Sixth Avenue,NATIONAL JUNIOR COLLEGE,Directed,897,,1,Walk
+Boon Lay,RIVER VALLEY HIGH SCHOOL,Directed,898,,1,Walk
+Lakeside,RIVER VALLEY HIGH SCHOOL,Directed,899,,1,Walk
+Tampines East,TEMASEK JUNIOR COLLEGE,Directed,900,,1,Walk
+Dover,ANGLO-CHINESE SCHOOL (INDEPENDENT),Directed,901,,1,Walk
+Buona Vista,ANGLO-CHINESE SCHOOL (INDEPENDENT),Directed,902,,1,Walk
+one-north,ANGLO-CHINESE SCHOOL (INDEPENDENT),Directed,903,,1,Walk
+Tan Kah Kee,HWA CHONG INSTITUTION,Directed,904,,1,Walk
+Bishan,RAFFLES INSTITUTION,Directed,905,,1,Walk
+Marymount,RAFFLES INSTITUTION,Directed,906,,1,Walk
+Stevens,ST. JOSEPH'S INSTITUTION,Directed,907,,1,Walk
+Kovan,ANDERSON SERANGOON JUNIOR COLLEGE,Directed,908,,1,Walk
+Bishan,EUNOIA JUNIOR COLLEGE,Directed,909,,1,Walk
+Marymount,EUNOIA JUNIOR COLLEGE,Directed,910,,1,Walk
+Ang Mo Kio,EUNOIA JUNIOR COLLEGE,Directed,911,,1,Walk
+Bright Hill,EUNOIA JUNIOR COLLEGE,Directed,912,,1,Walk
+Choa Chu Kang,JURONG PIONEER JUNIOR COLLEGE,Directed,913,,1,Walk
+Bukit Panjang,JURONG PIONEER JUNIOR COLLEGE,Directed,914,,1,Walk
+Phoenix,JURONG PIONEER JUNIOR COLLEGE,Directed,915,,1,Walk
+Pasir Ris,TAMPINES MERIDIAN JUNIOR COLLEGE,Directed,916,,1,Walk
+Kembangan,VICTORIA JUNIOR COLLEGE,Directed,917,,1,Walk
+Eunos,VICTORIA JUNIOR COLLEGE,Directed,918,,1,Walk
+Yishun,YISHUN INNOVA JUNIOR COLLEGE,Directed,919,,1,Walk
+Khatib,YISHUN INNOVA JUNIOR COLLEGE,Directed,920,,1,Walk
+Buona Vista,ANGLO-CHINESE JUNIOR COLLEGE,Directed,921,,1,Walk
+Toa Payoh,CATHOLIC JUNIOR COLLEGE,Directed,922,,1,Walk
+Novena,CATHOLIC JUNIOR COLLEGE,Directed,923,,1,Walk
+Stevens,CATHOLIC JUNIOR COLLEGE,Directed,924,,1,Walk
+Caldecott,CATHOLIC JUNIOR COLLEGE,Directed,925,,1,Walk
+Lorong Chuan,NANYANG JUNIOR COLLEGE,Directed,926,,1,Walk
+Yio Chu Kang,ITE COLLEGE CENTRAL,Directed,927,,1,Walk
+Ang Mo Kio,ITE COLLEGE CENTRAL,Directed,928,,1,Walk
+Choa Chu Kang,ITE COLLEGE WEST,Directed,929,,1,Walk
+Expo,ITE COLLEGE EAST,Directed,930,,1,Walk
+Simei,ITE COLLEGE EAST,Directed,931,,1,Walk
+Tanah Merah,ITE COLLEGE EAST,Directed,932,,1,Walk
+Bukit Batok,MILLENNIA INSTITUTE,Directed,933,,1,Walk
+Choa Chu Kang,South View,Directed,934,,1,Bukit Panjang LRT
+South View,Choa Chu Kang,Directed,935,,1,Bukit Panjang LRT
+South View,Keat Hong,Directed,936,,1,Bukit Panjang LRT
+Keat Hong,South View,Directed,937,,1,Bukit Panjang LRT
+Keat Hong,Teck Whye,Directed,938,,1,Bukit Panjang LRT
+Teck Whye,Keat Hong,Directed,939,,1,Bukit Panjang LRT
+Teck Whye,Phoenix,Directed,940,,1,Bukit Panjang LRT
+Phoenix,Teck Whye,Directed,941,,1,Bukit Panjang LRT
+Phoenix,Bukit Panjang,Directed,942,,1,Bukit Panjang LRT
+Bukit Panjang,Phoenix,Directed,943,,1,Bukit Panjang LRT
+Bukit Panjang,Petir,Directed,944,,1,Bukit Panjang LRT
+Petir,Bukit Panjang,Directed,945,,1,Bukit Panjang LRT
+Petir,Pending,Directed,946,,1,Bukit Panjang LRT
+Pending,Petir,Directed,947,,1,Bukit Panjang LRT
+Pending,Bangkit,Directed,948,,1,Bukit Panjang LRT
+Bangkit,Pending,Directed,949,,1,Bukit Panjang LRT
+Bangkit,Fajar,Directed,950,,1,Bukit Panjang LRT
+Fajar,Bangkit,Directed,951,,1,Bukit Panjang LRT
+Fajar,Segar,Directed,952,,1,Bukit Panjang LRT
+Segar,Fajar,Directed,953,,1,Bukit Panjang LRT
+Segar,Jelapang,Directed,954,,1,Bukit Panjang LRT
+Jelapang,Segar,Directed,955,,1,Bukit Panjang LRT
+Jelapang,Senja,Directed,956,,1,Bukit Panjang LRT
+Senja,Jelapang,Directed,957,,1,Bukit Panjang LRT
+Expo,Changi Airport,Directed,958,,1,Changi Airport Branch Line
+Changi Airport,Expo,Directed,959,,1,Changi Airport Branch Line
+Dhoby Ghaut,Bras Basah,Directed,960,,1,Circle Line
+Bras Basah,Dhoby Ghaut,Directed,961,,1,Circle Line
+Bras Basah,Esplanade,Directed,962,,1,Circle Line
+Esplanade,Bras Basah,Directed,963,,1,Circle Line
+Esplanade,Promenade,Directed,964,,1,Circle Line
+Promenade,Esplanade,Directed,965,,1,Circle Line
+Promenade,Nicoll Highway,Directed,966,,1,Circle Line
+Nicoll Highway,Promenade,Directed,967,,1,Circle Line
+Nicoll Highway,Stadium,Directed,968,,1,Circle Line
+Stadium,Nicoll Highway,Directed,969,,1,Circle Line
+Stadium,Mountbatten,Directed,970,,1,Circle Line
+Mountbatten,Stadium,Directed,971,,1,Circle Line
+Mountbatten,Dakota,Directed,972,,1,Circle Line
+Dakota,Mountbatten,Directed,973,,1,Circle Line
+Dakota,Paya Lebar,Directed,974,,1,Circle Line
+Paya Lebar,Dakota,Directed,975,,1,Circle Line
+Paya Lebar,MacPherson,Directed,976,,1,Circle Line
+MacPherson,Paya Lebar,Directed,977,,1,Circle Line
+MacPherson,Tai Seng,Directed,978,,1,Circle Line
+Tai Seng,MacPherson,Directed,979,,1,Circle Line
+Tai Seng,Bartley,Directed,980,,1,Circle Line
+Bartley,Tai Seng,Directed,981,,1,Circle Line
+Bartley,Serangoon,Directed,982,,1,Circle Line
+Serangoon,Bartley,Directed,983,,1,Circle Line
+Serangoon,Lorong Chuan,Directed,984,,1,Circle Line
+Lorong Chuan,Serangoon,Directed,985,,1,Circle Line
+Lorong Chuan,Bishan,Directed,986,,1,Circle Line
+Bishan,Lorong Chuan,Directed,987,,1,Circle Line
+Bishan,Marymount,Directed,988,,1,Circle Line
+Marymount,Bishan,Directed,989,,1,Circle Line
+Marymount,Caldecott,Directed,990,,1,Circle Line
+Caldecott,Marymount,Directed,991,,1,Circle Line
+Caldecott,Botanic Gardens,Directed,992,,1,Circle Line
+Botanic Gardens,Caldecott,Directed,993,,1,Circle Line
+Botanic Gardens,Farrer Road,Directed,994,,1,Circle Line
+Farrer Road,Botanic Gardens,Directed,995,,1,Circle Line
+Farrer Road,Holland Village,Directed,996,,1,Circle Line
+Holland Village,Farrer Road,Directed,997,,1,Circle Line
+Holland Village,Buona Vista,Directed,998,,1,Circle Line
+Buona Vista,Holland Village,Directed,999,,1,Circle Line
+Buona Vista,one-north,Directed,1000,,1,Circle Line
+one-north,Buona Vista,Directed,1001,,1,Circle Line
+one-north,Kent Ridge,Directed,1002,,1,Circle Line
+Kent Ridge,one-north,Directed,1003,,1,Circle Line
+Kent Ridge,Haw Par Villa,Directed,1004,,1,Circle Line
+Haw Par Villa,Kent Ridge,Directed,1005,,1,Circle Line
+Haw Par Villa,Pasir Panjang,Directed,1006,,1,Circle Line
+Pasir Panjang,Haw Par Villa,Directed,1007,,1,Circle Line
+Pasir Panjang,Labrador Park,Directed,1008,,1,Circle Line
+Labrador Park,Pasir Panjang,Directed,1009,,1,Circle Line
+Labrador Park,Telok Blangah,Directed,1010,,1,Circle Line
+Telok Blangah,Labrador Park,Directed,1011,,1,Circle Line
+Telok Blangah,HarbourFront,Directed,1012,,1,Circle Line
+HarbourFront,Telok Blangah,Directed,1013,,1,Circle Line
+Bayfront,Marina Bay,Directed,1014,,1,Circle Line Extension
+Marina Bay,Bayfront,Directed,1015,,1,Circle Line Extension
+Bukit Panjang,Cashew,Directed,1016,,1,Downtown Line
+Cashew,Bukit Panjang,Directed,1017,,1,Downtown Line
+Cashew,Hillview,Directed,1018,,1,Downtown Line
+Hillview,Cashew,Directed,1019,,1,Downtown Line
+Hillview,Beauty World,Directed,1020,,1,Downtown Line
+Beauty World,Hillview,Directed,1021,,1,Downtown Line
+Beauty World,King Albert Park,Directed,1022,,1,Downtown Line
+King Albert Park,Beauty World,Directed,1023,,1,Downtown Line
+King Albert Park,Sixth Avenue,Directed,1024,,1,Downtown Line
+Sixth Avenue,King Albert Park,Directed,1025,,1,Downtown Line
+Sixth Avenue,Tan Kah Kee,Directed,1026,,1,Downtown Line
+Tan Kah Kee,Sixth Avenue,Directed,1027,,1,Downtown Line
+Tan Kah Kee,Botanic Gardens,Directed,1028,,1,Downtown Line
+Botanic Gardens,Tan Kah Kee,Directed,1029,,1,Downtown Line
+Botanic Gardens,Stevens,Directed,1030,,1,Downtown Line
+Stevens,Botanic Gardens,Directed,1031,,1,Downtown Line
+Stevens,Newton,Directed,1032,,1,Downtown Line
+Newton,Stevens,Directed,1033,,1,Downtown Line
+Newton,Little India,Directed,1034,,1,Downtown Line
+Little India,Newton,Directed,1035,,1,Downtown Line
+Little India,Rochor,Directed,1036,,1,Downtown Line
+Rochor,Little India,Directed,1037,,1,Downtown Line
+Rochor,Bugis,Directed,1038,,1,Downtown Line
+Bugis,Rochor,Directed,1039,,1,Downtown Line
+Bugis,Promenade,Directed,1040,,1,Downtown Line
+Promenade,Bugis,Directed,1041,,1,Downtown Line
+Promenade,Bayfront,Directed,1042,,1,Downtown Line
+Bayfront,Promenade,Directed,1043,,1,Downtown Line
+Bayfront,Downtown,Directed,1044,,1,Downtown Line
+Downtown,Bayfront,Directed,1045,,1,Downtown Line
+Downtown,Telok Ayer,Directed,1046,,1,Downtown Line
+Telok Ayer,Downtown,Directed,1047,,1,Downtown Line
+Telok Ayer,Chinatown,Directed,1048,,1,Downtown Line
+Chinatown,Telok Ayer,Directed,1049,,1,Downtown Line
+Chinatown,Fort Canning,Directed,1050,,1,Downtown Line
+Fort Canning,Chinatown,Directed,1051,,1,Downtown Line
+Fort Canning,Bencoolen,Directed,1052,,1,Downtown Line
+Bencoolen,Fort Canning,Directed,1053,,1,Downtown Line
+Bencoolen,Jalan Besar,Directed,1054,,1,Downtown Line
+Jalan Besar,Bencoolen,Directed,1055,,1,Downtown Line
+Jalan Besar,Bendemeer,Directed,1056,,1,Downtown Line
+Bendemeer,Jalan Besar,Directed,1057,,1,Downtown Line
+Bendemeer,Geylang Bahru,Directed,1058,,1,Downtown Line
+Geylang Bahru,Bendemeer,Directed,1059,,1,Downtown Line
+Geylang Bahru,Mattar,Directed,1060,,1,Downtown Line
+Mattar,Geylang Bahru,Directed,1061,,1,Downtown Line
+Mattar,MacPherson,Directed,1062,,1,Downtown Line
+MacPherson,Mattar,Directed,1063,,1,Downtown Line
+MacPherson,Ubi,Directed,1064,,1,Downtown Line
+Ubi,MacPherson,Directed,1065,,1,Downtown Line
+Ubi,Kaki Bukit,Directed,1066,,1,Downtown Line
+Kaki Bukit,Ubi,Directed,1067,,1,Downtown Line
+Kaki Bukit,Bedok North,Directed,1068,,1,Downtown Line
+Bedok North,Kaki Bukit,Directed,1069,,1,Downtown Line
+Bedok North,Bedok Reservoir,Directed,1070,,1,Downtown Line
+Bedok Reservoir,Bedok North,Directed,1071,,1,Downtown Line
+Bedok Reservoir,Tampines West,Directed,1072,,1,Downtown Line
+Tampines West,Bedok Reservoir,Directed,1073,,1,Downtown Line
+Tampines West,Tampines,Directed,1074,,1,Downtown Line
+Tampines,Tampines West,Directed,1075,,1,Downtown Line
+Tampines,Tampines East,Directed,1076,,1,Downtown Line
+Tampines East,Tampines,Directed,1077,,1,Downtown Line
+Tampines East,Upper Changi,Directed,1078,,1,Downtown Line
+Upper Changi,Tampines East,Directed,1079,,1,Downtown Line
+Upper Changi,Expo,Directed,1080,,1,Downtown Line
+Expo,Upper Changi,Directed,1081,,1,Downtown Line
+Pasir Ris,Tampines,Directed,1082,,1,East-West Line
+Tampines,Pasir Ris,Directed,1083,,1,East-West Line
+Tampines,Simei,Directed,1084,,1,East-West Line
+Simei,Tampines,Directed,1085,,1,East-West Line
+Simei,Tanah Merah,Directed,1086,,1,East-West Line
+Tanah Merah,Simei,Directed,1087,,1,East-West Line
+Tanah Merah,Bedok,Directed,1088,,1,East-West Line
+Bedok,Tanah Merah,Directed,1089,,1,East-West Line
+Bedok,Kembangan,Directed,1090,,1,East-West Line
+Kembangan,Bedok,Directed,1091,,1,East-West Line
+Kembangan,Eunos,Directed,1092,,1,East-West Line
+Eunos,Kembangan,Directed,1093,,1,East-West Line
+Eunos,Paya Lebar,Directed,1094,,1,East-West Line
+Paya Lebar,Eunos,Directed,1095,,1,East-West Line
+Paya Lebar,Aljunied,Directed,1096,,1,East-West Line
+Aljunied,Paya Lebar,Directed,1097,,1,East-West Line
+Aljunied,Kallang,Directed,1098,,1,East-West Line
+Kallang,Aljunied,Directed,1099,,1,East-West Line
+Kallang,Lavender,Directed,1100,,1,East-West Line
+Lavender,Kallang,Directed,1101,,1,East-West Line
+Lavender,Bugis,Directed,1102,,1,East-West Line
+Bugis,Lavender,Directed,1103,,1,East-West Line
+Bugis,City Hall,Directed,1104,,1,East-West Line
+City Hall,Bugis,Directed,1105,,1,East-West Line
+City Hall,Raffles Place,Directed,1106,,1,North-South Line
+Raffles Place,City Hall,Directed,1107,,1,North-South Line
+Raffles Place,Tanjong Pagar,Directed,1108,,1,East-West Line
+Tanjong Pagar,Raffles Place,Directed,1109,,1,East-West Line
+Tanjong Pagar,Outram Park,Directed,1110,,1,East-West Line
+Outram Park,Tanjong Pagar,Directed,1111,,1,East-West Line
+Outram Park,Tiong Bahru,Directed,1112,,1,East-West Line
+Tiong Bahru,Outram Park,Directed,1113,,1,East-West Line
+Tiong Bahru,Redhill,Directed,1114,,1,East-West Line
+Redhill,Tiong Bahru,Directed,1115,,1,East-West Line
+Redhill,Queenstown,Directed,1116,,1,East-West Line
+Queenstown,Redhill,Directed,1117,,1,East-West Line
+Queenstown,Commonwealth,Directed,1118,,1,East-West Line
+Commonwealth,Queenstown,Directed,1119,,1,East-West Line
+Commonwealth,Buona Vista,Directed,1120,,1,East-West Line
+Buona Vista,Commonwealth,Directed,1121,,1,East-West Line
+Buona Vista,Dover,Directed,1122,,1,East-West Line
+Dover,Buona Vista,Directed,1123,,1,East-West Line
+Dover,Clementi,Directed,1124,,1,East-West Line
+Clementi,Dover,Directed,1125,,1,East-West Line
+Clementi,Jurong East,Directed,1126,,1,East-West Line
+Jurong East,Clementi,Directed,1127,,1,East-West Line
+Jurong East,Chinese Garden,Directed,1128,,1,East-West Line
+Chinese Garden,Jurong East,Directed,1129,,1,East-West Line
+Chinese Garden,Lakeside,Directed,1130,,1,East-West Line
+Lakeside,Chinese Garden,Directed,1131,,1,East-West Line
+Lakeside,Boon Lay,Directed,1132,,1,East-West Line
+Boon Lay,Lakeside,Directed,1133,,1,East-West Line
+Boon Lay,Pioneer,Directed,1134,,1,East-West Line
+Pioneer,Boon Lay,Directed,1135,,1,East-West Line
+Pioneer,Joo Koon,Directed,1136,,1,East-West Line
+Joo Koon,Pioneer,Directed,1137,,1,East-West Line
+Joo Koon,Gul Circle,Directed,1138,,1,East-West Line
+Gul Circle,Joo Koon,Directed,1139,,1,East-West Line
+Gul Circle,Tuas Crescent,Directed,1140,,1,East-West Line
+Tuas Crescent,Gul Circle,Directed,1141,,1,East-West Line
+Tuas Crescent,Tuas West Road,Directed,1142,,1,East-West Line
+Tuas West Road,Tuas Crescent,Directed,1143,,1,East-West Line
+Tuas West Road,Tuas Link,Directed,1144,,1,East-West Line
+Tuas Link,Tuas West Road,Directed,1145,,1,East-West Line
+HarbourFront,Outram Park,Directed,1146,,1,North East Line
+Outram Park,HarbourFront,Directed,1147,,1,North East Line
+Outram Park,Chinatown,Directed,1148,,1,North East Line
+Chinatown,Outram Park,Directed,1149,,1,North East Line
+Chinatown,Clarke Quay,Directed,1150,,1,North East Line
+Clarke Quay,Chinatown,Directed,1151,,1,North East Line
+Clarke Quay,Dhoby Ghaut,Directed,1152,,1,North East Line
+Dhoby Ghaut,Clarke Quay,Directed,1153,,1,North East Line
+Dhoby Ghaut,Little India,Directed,1154,,1,North East Line
+Little India,Dhoby Ghaut,Directed,1155,,1,North East Line
+Little India,Farrer Park,Directed,1156,,1,North East Line
+Farrer Park,Little India,Directed,1157,,1,North East Line
+Farrer Park,Boon Keng,Directed,1158,,1,North East Line
+Boon Keng,Farrer Park,Directed,1159,,1,North East Line
+Boon Keng,Potong Pasir,Directed,1160,,1,North East Line
+Potong Pasir,Boon Keng,Directed,1161,,1,North East Line
+Potong Pasir,Woodleigh,Directed,1162,,1,North East Line
+Woodleigh,Potong Pasir,Directed,1163,,1,North East Line
+Woodleigh,Serangoon,Directed,1164,,1,North East Line
+Serangoon,Woodleigh,Directed,1165,,1,North East Line
+Serangoon,Kovan,Directed,1166,,1,North East Line
+Kovan,Serangoon,Directed,1167,,1,North East Line
+Kovan,Hougang,Directed,1168,,1,North East Line
+Hougang,Kovan,Directed,1169,,1,North East Line
+Hougang,Buangkok,Directed,1170,,1,North East Line
+Buangkok,Hougang,Directed,1171,,1,North East Line
+Buangkok,Sengkang,Directed,1172,,1,North East Line
+Sengkang,Buangkok,Directed,1173,,1,North East Line
+Sengkang,Punggol,Directed,1174,,1,North East Line
+Punggol,Sengkang,Directed,1175,,1,North East Line
+Punggol,Punggol Coast,Directed,1176,,1,North East Line
+Punggol Coast,Punggol,Directed,1177,,1,North East Line
+Jurong East,Bukit Batok,Directed,1178,,1,North-South Line
+Bukit Batok,Jurong East,Directed,1179,,1,North-South Line
+Bukit Batok,Bukit Gombak,Directed,1180,,1,North-South Line
+Bukit Gombak,Bukit Batok,Directed,1181,,1,North-South Line
+Bukit Gombak,Choa Chu Kang,Directed,1182,,1,North-South Line
+Choa Chu Kang,Bukit Gombak,Directed,1183,,1,North-South Line
+Choa Chu Kang,Yew Tee,Directed,1184,,1,North-South Line
+Yew Tee,Choa Chu Kang,Directed,1185,,1,North-South Line
+Yew Tee,Kranji,Directed,1186,,1,North-South Line
+Kranji,Yew Tee,Directed,1187,,1,North-South Line
+Kranji,Marsiling,Directed,1188,,1,North-South Line
+Marsiling,Kranji,Directed,1189,,1,North-South Line
+Marsiling,Woodlands,Directed,1190,,1,North-South Line
+Woodlands,Marsiling,Directed,1191,,1,North-South Line
+Woodlands,Admiralty,Directed,1192,,1,North-South Line
+Admiralty,Woodlands,Directed,1193,,1,North-South Line
+Admiralty,Sembawang,Directed,1194,,1,North-South Line
+Sembawang,Admiralty,Directed,1195,,1,North-South Line
+Sembawang,Canberra,Directed,1196,,1,North-South Line
+Canberra,Sembawang,Directed,1197,,1,North-South Line
+Canberra,Yishun,Directed,1198,,1,North-South Line
+Yishun,Canberra,Directed,1199,,1,North-South Line
+Yishun,Khatib,Directed,1200,,1,North-South Line
+Khatib,Yishun,Directed,1201,,1,North-South Line
+Khatib,Yio Chu Kang,Directed,1202,,1,North-South Line
+Yio Chu Kang,Khatib,Directed,1203,,1,North-South Line
+Yio Chu Kang,Ang Mo Kio,Directed,1204,,1,North-South Line
+Ang Mo Kio,Yio Chu Kang,Directed,1205,,1,North-South Line
+Ang Mo Kio,Bishan,Directed,1206,,1,North-South Line
+Bishan,Ang Mo Kio,Directed,1207,,1,North-South Line
+Bishan,Braddell,Directed,1208,,1,North-South Line
+Braddell,Bishan,Directed,1209,,1,North-South Line
+Braddell,Toa Payoh,Directed,1210,,1,North-South Line
+Toa Payoh,Braddell,Directed,1211,,1,North-South Line
+Toa Payoh,Novena,Directed,1212,,1,North-South Line
+Novena,Toa Payoh,Directed,1213,,1,North-South Line
+Novena,Newton,Directed,1214,,1,North-South Line
+Newton,Novena,Directed,1215,,1,North-South Line
+Newton,Orchard,Directed,1216,,1,North-South Line
+Orchard,Newton,Directed,1217,,1,North-South Line
+Orchard,Somerset,Directed,1218,,1,North-South Line
+Somerset,Orchard,Directed,1219,,1,North-South Line
+Somerset,Dhoby Ghaut,Directed,1220,,1,North-South Line
+Dhoby Ghaut,Somerset,Directed,1221,,1,North-South Line
+Dhoby Ghaut,City Hall,Directed,1222,,1,North-South Line
+City Hall,Dhoby Ghaut,Directed,1223,,1,North-South Line
+Raffles Place,Marina Bay,Directed,1226,,1,North-South Line
+Marina Bay,Raffles Place,Directed,1227,,1,North-South Line
+Marina Bay,Marina South Pier,Directed,1228,,1,North-South Line
+Marina South Pier,Marina Bay,Directed,1229,,1,North-South Line
+Punggol,Cove,Directed,1230,,1,Punggol LRT
+Cove,Punggol,Directed,1231,,1,Punggol LRT
+Cove,Meridian,Directed,1232,,1,Punggol LRT
+Meridian,Cove,Directed,1233,,1,Punggol LRT
+Meridian,Coral Edge,Directed,1234,,1,Punggol LRT
+Coral Edge,Meridian,Directed,1235,,1,Punggol LRT
+Coral Edge,Riviera,Directed,1236,,1,Punggol LRT
+Riviera,Coral Edge,Directed,1237,,1,Punggol LRT
+Riviera,Kadaloor,Directed,1238,,1,Punggol LRT
+Kadaloor,Riviera,Directed,1239,,1,Punggol LRT
+Kadaloor,Oasis,Directed,1240,,1,Punggol LRT
+Oasis,Kadaloor,Directed,1241,,1,Punggol LRT
+Oasis,Damai,Directed,1242,,1,Punggol LRT
+Damai,Oasis,Directed,1243,,1,Punggol LRT
+Sam Kee,Punggol Point,Directed,1246,,1,Punggol LRT
+Punggol Point,Sam Kee,Directed,1247,,1,Punggol LRT
+Punggol Point,Samudera,Directed,1248,,1,Punggol LRT
+Samudera,Punggol Point,Directed,1249,,1,Punggol LRT
+Samudera,Nibong,Directed,1250,,1,Punggol LRT
+Nibong,Samudera,Directed,1251,,1,Punggol LRT
+Nibong,Sumang,Directed,1252,,1,Punggol LRT
+Sumang,Nibong,Directed,1253,,1,Punggol LRT
+Sumang,Soo Teck,Directed,1254,,1,Punggol LRT
+Soo Teck,Sumang,Directed,1255,,1,Punggol LRT
+Sengkang,Compassvale,Directed,1256,,1,Sengkang LRT
+Compassvale,Sengkang,Directed,1257,,1,Sengkang LRT
+Compassvale,Rumbia,Directed,1258,,1,Sengkang LRT
+Rumbia,Compassvale,Directed,1259,,1,Sengkang LRT
+Rumbia,Bakau,Directed,1260,,1,Sengkang LRT
+Bakau,Rumbia,Directed,1261,,1,Sengkang LRT
+Bakau,Kangkar,Directed,1262,,1,Sengkang LRT
+Kangkar,Bakau,Directed,1263,,1,Sengkang LRT
+Kangkar,Ranggung,Directed,1264,,1,Sengkang LRT
+Ranggung,Kangkar,Directed,1265,,1,Sengkang LRT
+Sam Kee,Punggol,Directed,1342,,1,Punggol LRT
+Punggol,Sam Kee,Directed,1343,,1,Punggol LRT
+Cheng Lim,Farmway,Directed,1268,,1,Sengkang LRT
+Farmway,Cheng Lim,Directed,1269,,1,Sengkang LRT
+Farmway,Kupang,Directed,1270,,1,Sengkang LRT
+Kupang,Farmway,Directed,1271,,1,Sengkang LRT
+Kupang,Thanggam,Directed,1272,,1,Sengkang LRT
+Thanggam,Kupang,Directed,1273,,1,Sengkang LRT
+Thanggam,Fernvale,Directed,1274,,1,Sengkang LRT
+Fernvale,Thanggam,Directed,1275,,1,Sengkang LRT
+Fernvale,Layar,Directed,1276,,1,Sengkang LRT
+Layar,Fernvale,Directed,1277,,1,Sengkang LRT
+Layar,Tongkang,Directed,1278,,1,Sengkang LRT
+Tongkang,Layar,Directed,1279,,1,Sengkang LRT
+Tongkang,Renjong,Directed,1280,,1,Sengkang LRT
+Renjong,Tongkang,Directed,1281,,1,Sengkang LRT
+Woodlands North,Woodlands,Directed,1282,,1,Thomson-East Coast Line
+Woodlands,Woodlands North,Directed,1283,,1,Thomson-East Coast Line
+Woodlands,Woodlands South,Directed,1284,,1,Thomson-East Coast Line
+Woodlands South,Woodlands,Directed,1285,,1,Thomson-East Coast Line
+Woodlands South,Springleaf,Directed,1286,,1,Thomson-East Coast Line
+Springleaf,Woodlands South,Directed,1287,,1,Thomson-East Coast Line
+Springleaf,Lentor,Directed,1288,,1,Thomson-East Coast Line
+Lentor,Springleaf,Directed,1289,,1,Thomson-East Coast Line
+Lentor,Mayflower,Directed,1290,,1,Thomson-East Coast Line
+Mayflower,Lentor,Directed,1291,,1,Thomson-East Coast Line
+Mayflower,Bright Hill,Directed,1292,,1,Thomson-East Coast Line
+Bright Hill,Mayflower,Directed,1293,,1,Thomson-East Coast Line
+Bright Hill,Upper Thomson,Directed,1294,,1,Thomson-East Coast Line
+Upper Thomson,Bright Hill,Directed,1295,,1,Thomson-East Coast Line
+Upper Thomson,Caldecott,Directed,1296,,1,Thomson-East Coast Line
+Caldecott,Upper Thomson,Directed,1297,,1,Thomson-East Coast Line
+Caldecott,Stevens,Directed,1298,,1,Thomson-East Coast Line
+Stevens,Caldecott,Directed,1299,,1,Thomson-East Coast Line
+Stevens,Napier,Directed,1300,,1,Thomson-East Coast Line
+Napier,Stevens,Directed,1301,,1,Thomson-East Coast Line
+Napier,Orchard Boulevard,Directed,1302,,1,Thomson-East Coast Line
+Orchard Boulevard,Napier,Directed,1303,,1,Thomson-East Coast Line
+Orchard Boulevard,Orchard,Directed,1304,,1,Thomson-East Coast Line
+Orchard,Orchard Boulevard,Directed,1305,,1,Thomson-East Coast Line
+Orchard,Great World,Directed,1306,,1,Thomson-East Coast Line
+Great World,Orchard,Directed,1307,,1,Thomson-East Coast Line
+Great World,Havelock,Directed,1308,,1,Thomson-East Coast Line
+Havelock,Great World,Directed,1309,,1,Thomson-East Coast Line
+Havelock,Outram Park,Directed,1310,,1,Thomson-East Coast Line
+Outram Park,Havelock,Directed,1311,,1,Thomson-East Coast Line
+Outram Park,Maxwell,Directed,1312,,1,Thomson-East Coast Line
+Maxwell,Outram Park,Directed,1313,,1,Thomson-East Coast Line
+Maxwell,Shenton Way,Directed,1314,,1,Thomson-East Coast Line
+Shenton Way,Maxwell,Directed,1315,,1,Thomson-East Coast Line
+Shenton Way,Marina Bay,Directed,1316,,1,Thomson-East Coast Line
+Marina Bay,Shenton Way,Directed,1317,,1,Thomson-East Coast Line
+Marina Bay,Gardens by the Bay,Directed,1318,,1,Thomson-East Coast Line
+Gardens by the Bay,Marina Bay,Directed,1319,,1,Thomson-East Coast Line
+Gardens by the Bay,Tanjong Rhu,Directed,1320,,1,Thomson-East Coast Line
+Tanjong Rhu,Gardens by the Bay,Directed,1321,,1,Thomson-East Coast Line
+Tanjong Rhu,Katong Park,Directed,1322,,1,Thomson-East Coast Line
+Katong Park,Tanjong Rhu,Directed,1323,,1,Thomson-East Coast Line
+Katong Park,Tanjong Katong,Directed,1324,,1,Thomson-East Coast Line
+Tanjong Katong,Katong Park,Directed,1325,,1,Thomson-East Coast Line
+Tanjong Katong,Marine Parade,Directed,1326,,1,Thomson-East Coast Line
+Marine Parade,Tanjong Katong,Directed,1327,,1,Thomson-East Coast Line
+Marine Parade,Marine Terrace,Directed,1328,,1,Thomson-East Coast Line
+Marine Terrace,Marine Parade,Directed,1329,,1,Thomson-East Coast Line
+Marine Terrace,Siglap,Directed,1330,,1,Thomson-East Coast Line
+Siglap,Marine Terrace,Directed,1331,,1,Thomson-East Coast Line
+Siglap,Bayshore,Directed,1332,,1,Thomson-East Coast Line
+Bayshore,Siglap,Directed,1333,,1,Thomson-East Coast Line
+Senja,Bukit Panjang,Directed,1334,,1,Bukit Panjang LRT
+Bukit Panjang,Senja,Directed,1335,,1,Bukit Panjang LRT
+Renjong,Sengkang,Directed,1336,,1,Sengkang LRT
+Sengkang,Renjong,Directed,1337,,1,Sengkang LRT
+Cheng Lim,Sengkang,Directed,1338,,1,Sengkang LRT
+Sengkang,Cheng Lim,Directed,1339,,1,Sengkang LRT
+Sengkang,Ranggung,Directed,1340,,1,Sengkang LRT
+Ranggung,Sengkang,Directed,1341,,1,Sengkang LRT
+Punggol,Soo Teck,Directed,1344,,1,Punggol LRT
+Soo Teck,Punggol,Directed,1345,,1,Punggol LRT
+Damai,Punggol,Directed,1346,,1,Punggol LRT
+Punggol,Damai,Directed,1347,,1,Punggol LRT
+Expo,Tanah Merah,Directed,1352,,1,Changi Airport Branch Line
+Potong Pasir,0,Directed,1350,,1,Walk
+Tanah Merah,Expo,Directed,1353,,1,Changi Airport Branch Line

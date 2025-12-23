@@ -1,0 +1,207 @@
+Id,Label,Type
+Admiralty,Admiralty,MRT STATION
+Canberra,Canberra,MRT STATION
+Yishun,Yishun,MRT STATION
+Ang Mo Kio,Ang Mo Kio,MRT STATION
+Yio Chu Kang,Yio Chu Kang,MRT STATION
+Bartley,Bartley,MRT STATION
+Tai Seng,Tai Seng,MRT STATION
+Braddell,Braddell,MRT STATION
+Toa Payoh,Toa Payoh,MRT STATION
+Bedok,Bedok,MRT STATION
+Bedok Reservoir,Bedok Reservoir,MRT STATION
+Tanah Merah,Tanah Merah,MRT STATION
+Boon Keng,Boon Keng,MRT STATION
+Boon Lay,Boon Lay,MRT STATION
+Hougang,Hougang,MRT STATION
+Serangoon,Serangoon,MRT STATION
+Sengkang,Sengkang,MRT STATION
+Dakota,Dakota,MRT STATION
+Bukit Batok,Bukit Batok,MRT STATION
+Redhill,Redhill,MRT STATION
+Choa Chu Kang,Choa Chu Kang,MRT STATION
+Sembawang,Sembawang,MRT STATION
+Simei,Simei,MRT STATION
+Phoenix,Phoenix,MRT STATION
+Clementi,Clementi,MRT STATION
+Jurong East,Jurong East,MRT STATION
+Compassvale,Compassvale,MRT STATION
+Tampines,Tampines,MRT STATION
+Bukit Gombak,Bukit Gombak,MRT STATION
+Tampines East,Tampines East,MRT STATION
+Punggol,Punggol,MRT STATION
+Woodlands,Woodlands,MRT STATION
+Chinese Garden,Chinese Garden,MRT STATION
+Lakeside,Lakeside,MRT STATION
+Tiong Bahru,Tiong Bahru,MRT STATION
+Meridian,Meridian,MRT STATION
+Bukit Panjang,Bukit Panjang,MRT STATION
+Petir,Petir,MRT STATION
+Bishan,Bishan,MRT STATION
+Buangkok,Buangkok,MRT STATION
+Tampines West,Tampines West,MRT STATION
+Pioneer,Pioneer,MRT STATION
+Joo Koon,Joo Koon,MRT STATION
+Haw Par Villa,Haw Par Villa,MRT STATION
+Yew Tee,Yew Tee,MRT STATION
+Pasir Ris,Pasir Ris,MRT STATION
+Marsiling,Marsiling,MRT STATION
+Mayflower,Mayflower,MRT STATION
+Khatib,Khatib,MRT STATION
+Dover,Dover,MRT STATION
+Ranggung,Ranggung,MRT STATION
+Outram Park,Outram Park,MRT STATION
+Chinatown,Chinatown,MRT STATION
+Layar,Layar,MRT STATION
+Marymount,Marymount,MRT STATION
+Bright Hill,Bright Hill,MRT STATION
+Cove,Cove,MRT STATION
+Queenstown,Queenstown,MRT STATION
+Commonwealth,Commonwealth,MRT STATION
+Kangkar,Kangkar,MRT STATION
+Jelapang,Jelapang,MRT STATION
+Senja,Senja,MRT STATION
+Woodlands South,Woodlands South,MRT STATION
+Newton,Newton,MRT STATION
+Stevens,Stevens,MRT STATION
+Cashew,Cashew,MRT STATION
+Kembangan,Kembangan,MRT STATION
+Eunos,Eunos,MRT STATION
+Paya Lebar,Paya Lebar,MRT STATION
+Marine Terrace,Marine Terrace,MRT STATION
+HarbourFront,HarbourFront,MRT STATION
+Buona Vista,Buona Vista,MRT STATION
+one-north,one-north,MRT STATION
+Aljunied,Aljunied,MRT STATION
+Ubi,Ubi,MRT STATION
+MacPherson,MacPherson,MRT STATION
+Renjong,Renjong,MRT STATION
+Tongkang,Tongkang,MRT STATION
+Kovan,Kovan,MRT STATION
+Potong Pasir,Potong Pasir,MRT STATION
+Farrer Road,Farrer Road,MRT STATION
+Woodleigh,Woodleigh,MRT STATION
+Mattar,Mattar,MRT STATION
+Siglap,Siglap,MRT STATION
+King Albert Park,King Albert Park,MRT STATION
+Sixth Avenue,Sixth Avenue,MRT STATION
+Tan Kah Kee,Tan Kah Kee,MRT STATION
+Caldecott,Caldecott,MRT STATION
+NANYANG POLYTECHNIC,NANYANG POLYTECHNIC,POLY
+NGEE ANN POLYTECHNIC,NGEE ANN POLYTECHNIC,POLY
+Woodlands North,Woodlands North,MRT STATION
+REPUBLIC POLYTECHNIC,REPUBLIC POLYTECHNIC,POLY
+SINGAPORE POLYTECHNIC,SINGAPORE POLYTECHNIC,POLY
+TEMASEK POLYTECHNIC,TEMASEK POLYTECHNIC,POLY
+Katong Park,Katong Park,MRT STATION
+DUNMAN HIGH SCHOOL,DUNMAN HIGH SCHOOL,JC
+Kallang,Kallang,MRT STATION
+Mountbatten,Mountbatten,MRT STATION
+Botanic Gardens,Botanic Gardens,MRT STATION
+NATIONAL JUNIOR COLLEGE,NATIONAL JUNIOR COLLEGE,JC
+RIVER VALLEY HIGH SCHOOL,RIVER VALLEY HIGH SCHOOL,JC
+TEMASEK JUNIOR COLLEGE,TEMASEK JUNIOR COLLEGE,JC
+ANGLO-CHINESE SCHOOL (INDEPENDENT),ANGLO-CHINESE SCHOOL (INDEPENDENT),JC
+HWA CHONG INSTITUTION,HWA CHONG INSTITUTION,JC
+RAFFLES INSTITUTION,RAFFLES INSTITUTION,JC
+ST. JOSEPH'S INSTITUTION,ST. JOSEPH'S INSTITUTION,JC
+ANDERSON SERANGOON JUNIOR COLLEGE,ANDERSON SERANGOON JUNIOR COLLEGE,JC
+EUNOIA JUNIOR COLLEGE,EUNOIA JUNIOR COLLEGE,JC
+JURONG PIONEER JUNIOR COLLEGE,JURONG PIONEER JUNIOR COLLEGE,JC
+TAMPINES MERIDIAN JUNIOR COLLEGE,TAMPINES MERIDIAN JUNIOR COLLEGE,JC
+VICTORIA JUNIOR COLLEGE,VICTORIA JUNIOR COLLEGE,JC
+YISHUN INNOVA JUNIOR COLLEGE,YISHUN INNOVA JUNIOR COLLEGE,JC
+ANGLO-CHINESE JUNIOR COLLEGE,ANGLO-CHINESE JUNIOR COLLEGE,JC
+CATHOLIC JUNIOR COLLEGE,CATHOLIC JUNIOR COLLEGE,JC
+Novena,Novena,MRT STATION
+Lorong Chuan,Lorong Chuan,MRT STATION
+NANYANG JUNIOR COLLEGE,NANYANG JUNIOR COLLEGE,JC
+ITE COLLEGE CENTRAL,ITE COLLEGE CENTRAL,ITE
+ITE COLLEGE WEST,ITE COLLEGE WEST,ITE
+Expo,Expo,MRT STATION
+ITE COLLEGE EAST,ITE COLLEGE EAST,ITE
+MILLENNIA INSTITUTE,MILLENNIA INSTITUTE,MI
+South View,South View,MRT STATION
+Keat Hong,Keat Hong,MRT STATION
+Teck Whye,Teck Whye,MRT STATION
+Pending,Pending,MRT STATION
+Bangkit,Bangkit,MRT STATION
+Fajar,Fajar,MRT STATION
+Segar,Segar,MRT STATION
+Changi Airport,Changi Airport,MRT STATION
+Dhoby Ghaut,Dhoby Ghaut,MRT STATION
+Bras Basah,Bras Basah,MRT STATION
+Esplanade,Esplanade,MRT STATION
+Promenade,Promenade,MRT STATION
+Nicoll Highway,Nicoll Highway,MRT STATION
+Stadium,Stadium,MRT STATION
+Holland Village,Holland Village,MRT STATION
+Kent Ridge,Kent Ridge,MRT STATION
+Pasir Panjang,Pasir Panjang,MRT STATION
+Labrador Park,Labrador Park,MRT STATION
+Telok Blangah,Telok Blangah,MRT STATION
+Bayfront,Bayfront,MRT STATION
+Marina Bay,Marina Bay,MRT STATION
+Hillview,Hillview,MRT STATION
+Beauty World,Beauty World,MRT STATION
+Little India,Little India,MRT STATION
+Rochor,Rochor,MRT STATION
+Bugis,Bugis,MRT STATION
+Downtown,Downtown,MRT STATION
+Telok Ayer,Telok Ayer,MRT STATION
+Fort Canning,Fort Canning,MRT STATION
+Bencoolen,Bencoolen,MRT STATION
+Jalan Besar,Jalan Besar,MRT STATION
+Bendemeer,Bendemeer,MRT STATION
+Geylang Bahru,Geylang Bahru,MRT STATION
+Kaki Bukit,Kaki Bukit,MRT STATION
+Bedok North,Bedok North,MRT STATION
+Upper Changi,Upper Changi,MRT STATION
+Lavender,Lavender,MRT STATION
+City Hall,City Hall,MRT STATION
+Raffles Place,Raffles Place,MRT STATION
+Tanjong Pagar,Tanjong Pagar,MRT STATION
+Gul Circle,Gul Circle,MRT STATION
+Tuas Crescent,Tuas Crescent,MRT STATION
+Tuas West Road,Tuas West Road,MRT STATION
+Tuas Link,Tuas Link,MRT STATION
+Clarke Quay,Clarke Quay,MRT STATION
+Farrer Park,Farrer Park,MRT STATION
+Punggol Coast,Punggol Coast,MRT STATION
+Kranji,Kranji,MRT STATION
+Orchard,Orchard,MRT STATION
+Somerset,Somerset,MRT STATION
+Marina South Pier,Marina South Pier,MRT STATION
+Coral Edge,Coral Edge,MRT STATION
+Riviera,Riviera,MRT STATION
+Kadaloor,Kadaloor,MRT STATION
+Oasis,Oasis,MRT STATION
+Damai,Damai,MRT STATION
+Sam Kee,Sam Kee,MRT STATION
+Punggol Point,Punggol Point,MRT STATION
+Samudera,Samudera,MRT STATION
+Nibong,Nibong,MRT STATION
+Sumang,Sumang,MRT STATION
+Soo Teck,Soo Teck,MRT STATION
+Rumbia,Rumbia,MRT STATION
+Bakau,Bakau,MRT STATION
+Cheng Lim,Cheng Lim,MRT STATION
+Farmway,Farmway,MRT STATION
+Kupang,Kupang,MRT STATION
+Thanggam,Thanggam,MRT STATION
+Fernvale,Fernvale,MRT STATION
+Springleaf,Springleaf,MRT STATION
+Lentor,Lentor,MRT STATION
+Upper Thomson,Upper Thomson,MRT STATION
+Napier,Napier,MRT STATION
+Orchard Boulevard,Orchard Boulevard,MRT STATION
+Great World,Great World,MRT STATION
+Havelock,Havelock,MRT STATION
+Maxwell,Maxwell,MRT STATION
+Shenton Way,Shenton Way,MRT STATION
+Gardens by the Bay,Gardens by the Bay,MRT STATION
+Tanjong Rhu,Tanjong Rhu,MRT STATION
+Tanjong Katong,Tanjong Katong,MRT STATION
+Marine Parade,Marine Parade,MRT STATION
+Bayshore,Bayshore,MRT STATION
+0,ST ANDREW'S JUNIOR COLLEGE,JC
